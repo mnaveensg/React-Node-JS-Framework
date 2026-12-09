@@ -21,7 +21,7 @@
     "i18n:undo": "node scripts/i18n-service.mjs --undo"
   },
   "dependencies": {
-    "@hookform/resolvers": "7.0.10",
+    "@hookform/resolvers": "7.0.12",
     "@reduxjs/toolkit": "2.16.0",
     "@tailwindcss/vite": "4.3.5",
     "@tanstack/react-query": "5.108.4",
